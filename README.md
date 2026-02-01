@@ -12,7 +12,7 @@
 
 - 🔭 Currently diving deep into **Solana development** using **Rust + Anchor**
 - 💻 Power user of **Linux (Arch-based)** with custom setups like **Hyprland**
-- 🧰 Interested in Systems Programming, Blockchain, and Real-world Open Source Projects
+- 🧰 Interested in Systems Programming, Blockchain, Networking, CyberSecurity, and Real-world Open Source Projects
 - 💬 Ask me about tech, design, or anything creative
 ---
 
