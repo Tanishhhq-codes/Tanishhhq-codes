@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Tanishiq Jaiswal</h1> https://www.tanishhq.tech/
+<h1 align="center">Hi 👋, I'm Tanishiq Jaiswal</h1> 
 <p align="center">
   🚀 B.Tech CSE (Cloud Computing) @ SRM | Web3 & Solana Dev | Linux Enthusiast |
   Exploring Blockchain, Systems, and Open Source!
@@ -51,4 +51,5 @@
   <a href="https://www.linkedin.com/in/tanishiq-jaiswal-544137330"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
   <a href="https://x.com/_tanishiq"><img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=twitter" /></a>
   <a href="mailto:jaiswaltanishq10@gmail.com"><img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail" /></a>
+  My Website - https://www.tanishhq.tech/
 </p>
